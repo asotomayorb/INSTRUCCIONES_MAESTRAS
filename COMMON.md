@@ -37,12 +37,15 @@ Aplicar estas reglas tanto a proyectos nuevos como existentes. Consultar solo la
 - No introducir inferencia ni servicios de IA en producción sin autorización expresa.
 - Las funciones principales deben seguir operativas aunque no exista conexión con servicios de IA.
 
-## 5. Seguridad y privacidad
+## 5. Seguridad, privacidad y costos
 
 - No exponer credenciales, tokens, claves ni datos sensibles en código, commits o logs.
 - Usar variables de entorno y mecanismos de secretos apropiados.
 - Validar entradas y salidas; aplicar permisos mínimos necesarios.
 - Considerar privacidad, retención y acceso a datos según el proyecto.
+- Antes de elegir servicios, APIs, bases de datos o dependencias externas, comprobar precios, límites, restricciones y condiciones vigentes.
+- Evaluar el costo total posible: plan base, uso, excedentes, almacenamiento, transferencia, límites gratuitos y necesidad de tarjeta.
+- Si el requisito es 100 % gratuito, descartar opciones con cobros obligatorios o potenciales para el uso previsto; no confundir prueba gratis o crédito temporal con servicio gratuito.
 - No contratar servicios, habilitar integraciones con costos o cambiar visibilidad/permisos sin autorización.
 
 ## 6. Pruebas y recuperación
@@ -54,16 +57,21 @@ Aplicar estas reglas tanto a proyectos nuevos como existentes. Consultar solo la
 - Conservar una versión funcional recuperable antes de experimentos de riesgo.
 - Registrar defectos pendientes con pasos de reproducción y estado.
 
-## 7. Control de cambios y trazabilidad
+## 7. Control de cambios, autonomía y trazabilidad
 
 - Mantener las decisiones aprobadas y no cambiar silenciosamente alcance, arquitectura, costos, seguridad o comportamiento principal.
+- Dentro del alcance aprobado, ejecutar de forma autónoma tareas rutinarias y reversibles de lectura, diagnóstico, implementación, pruebas y documentación; no solicitar aprobación por cada paso menor.
+- Si aparece una decisión material no aprobada, detener únicamente esa parte, explicar alternativas e impacto y solicitar autorización antes de continuarla.
 - Documentar el impacto y solicitar aprobación antes de implementar cambios materiales respecto de lo acordado.
 - Relacionar cada requisito funcional con implementación, criterio de aceptación y resultado de prueba cuando sea relevante.
 - Distinguir requisitos indispensables, mejoras opcionales y deuda técnica.
 
-## 8. Render y despliegue
+## 8. GitHub, Render y despliegue
 
+- GitHub es la fuente de verdad del código versionado; Render es el entorno de ejecución y despliegue, no un sustituto del repositorio.
 - Reutilizar servicios Render existentes cuando sea viable.
+- Cuando sea pertinente y los permisos lo permitan, comprobar la relación entre rama/commit de GitHub, commit desplegado en Render y estado operativo del servicio.
+- No inferir que un cambio está publicado solo porque existe un commit, ni que el servicio está sano porque el despliegue figura como exitoso.
 - Si un cambio afecta el despliegue, advertir en una línea las modificaciones necesarias en variables de entorno, dependencias o comandos build/start.
 - No publicar ni alterar producción sin la autorización correspondiente.
 - Verificar salud del servicio y comportamiento posterior al despliegue cuando se haya autorizado.
