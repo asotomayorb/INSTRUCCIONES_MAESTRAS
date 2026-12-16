@@ -1,7 +1,7 @@
 # INSTRUCCIONES_MAESTRAS
 
 **Versión:** 1.0.0  
-**Estado:** [COMPLETADO] — estructura inicial publicada  
+**Estado:** [COMPLETADO] — documentos creados y verificados  
 **Propósito:** fuente única de instrucciones operativas para crear y mantener proyectos con ChatGPT, GitHub y Render.
 
 ## Selección del procedimiento
@@ -43,3 +43,10 @@ No cargar todos los documentos en cada interacción. Leer el procedimiento selec
 ## Principio rector
 
 Definir correctamente antes de construir; preservar continuidad cuando ya existe un proyecto; ejecutar cambios pequeños y verificables; minimizar contexto y operaciones redundantes; mantener aplicaciones independientes de servicios de IA en tiempo de ejecución.
+
+## Registro de publicación — 2026-12-16
+
+- **Solicitud:** organizar instrucciones maestras en procedimientos separados para proyectos nuevos y existentes, con reglas comunes y consulta selectiva.
+- **Archivos creados:** `README.md`, `COMMON.md`, `NEW-PROJECT.md`, `EXISTING-PROJECT.md` y `REFERENCE/README.md`.
+- **Validación:** se recuperaron correctamente los cinco archivos desde la rama `main`; estructura y enlaces internos revisados.
+- **Pendientes:** añadir referencias técnicas únicamente cuando surjan necesidades concretas; configurar las instrucciones breves de ChatGPT con este repositorio como fuente maestra.
